@@ -1,0 +1,38 @@
+# Synthesis outputs
+*.asc
+*.bin
+*.json
+*.rpt
+
+# Simulation outputs
+*.vcd
+*.fst
+*.ghw
+*.vvp
+*.lxt
+
+# Tool-specific files
+*.log
+*.blif
+*.edf
+*.edif
+
+# Timing analysis
+*.sta
+
+# Place and route outputs
+*.pnr
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+out/
